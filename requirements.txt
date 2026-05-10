@@ -1,0 +1,20 @@
+# Python 3.10+ recommended
+# scikit-learn / joblib: keep versions aligned with how best_classification_pipeline_25.pkl was trained;
+# if load fails, upgrade/downgrade sklearn to match your pickle or re-export the model.
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+python-multipart>=0.0.9,<1
+sqlalchemy>=2.0,<3
+pydantic>=2,<3
+PyJWT>=2.8,<3
+passlib[bcrypt]>=1.7.4
+bcrypt>=4,<5
+httpx>=0.27,<1
+pandas>=2,<3
+joblib>=1.3,<2
+scikit-learn>=1.4,<2
+streamlit>=1.33,<2
+plotly>=5.18,<6
+requests>=2.31,<3
+python-dotenv>=1.0,<2
+streamlit-echarts==0.6.0

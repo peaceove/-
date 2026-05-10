@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local runtime logs (start_all.sh)
+*.log
+
+.env
+*.db
+.DS_Store
+.idea/
+model_assets/*.pkl
+# 明确指定绝不上传的训练与特征数据
+最优模型.xlsx
+波5_分类_1(特征筛选)数据.xlsx
